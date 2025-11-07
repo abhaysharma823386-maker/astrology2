@@ -22,7 +22,11 @@ import gallery1 from "../../Front/assest/imgs/gallery-3.jpeg"
 import gallery2 from "../../Front/assest/imgs/gallery4.jpeg"
 import gallery3 from "../../Front/assest/imgs/gallery5.jpeg"
 import gallery4 from "../../Front/assest/imgs/gallery6.jpeg"
-import bgstarimg from "../..//Front/assest/imgs/choose.png"
+import bgstarimg from "../..//Front/assest/imgs/choose1.png"
+import bgstarimg2 from "../..//Front/assest/imgs/choose2.png"
+import bgstarimg3 from "../..//Front/assest/imgs/choose3.png"
+import bgstarimg4 from "../..//Front/assest/imgs/choose4.png"
+import bgstarimg5 from "../..//Front/assest/imgs/choose5.png"
 import ringImg from "../..//Front/assest/imgs/prod1.jpg"
 import ringImg2 from "../..//Front/assest/imgs/prod2.jpg"
 import ringImg3 from "../..//Front/assest/imgs/prod3.jpg"
@@ -642,7 +646,7 @@ const Home = () => {
                         </p>
                     </div>
                     <div className='md:w-[15%] m-auto my-10 md:my-0 w-[50%]'>
-                        <div className='bg-no-repeat w=[200px] h-=[300px]' style={{ backgroundImage: `url(${bgstarimg})`, backgroundSize: '100%', backgroundPosition: 'center' }}>
+                        <div className='bg-no-repeat w=[200px] h-=[300px]' style={{ backgroundImage: `url(${bgstarimg2})`, backgroundSize: '100%', backgroundPosition: 'center' }}>
                             <p className=' text-white text-3xl font-bold p-13 ps-8 text-center'>+100</p>
                         </div>
                         <p className='text-sm text-center font-bold text-white mt-5 hover:text-yellow-700 duration-300'>
@@ -651,7 +655,7 @@ const Home = () => {
                         </p>
                     </div>
                     <div className='md:w-[15%] m-auto my-10 md:my-0 w-[50%]'>
-                        <div className='bg-no-repeat w=[200px] h-=[300px]' style={{ backgroundImage: `url(${bgstarimg})`, backgroundSize: '100%', backgroundPosition: 'center' }}>
+                        <div className='bg-no-repeat w=[200px] h-=[300px]' style={{ backgroundImage: `url(${bgstarimg3})`, backgroundSize: '100%', backgroundPosition: 'center' }}>
                             <p className=' text-white text-3xl font-bold p-13 ps-8 text-center'>+100</p>
                         </div>
                         <p className='text-sm text-center font-bold text-white mt-5 hover:text-yellow-700 duration-300'>
@@ -660,7 +664,7 @@ const Home = () => {
                         </p>
                     </div>
                     <div className='md:w-[15%] m-auto my-10 md:my-0 w-[50%]'>
-                        <div className='bg-no-repeat w=[200px] h-=[300px]' style={{ backgroundImage: `url(${bgstarimg})`, backgroundSize: '100%', backgroundPosition: 'center' }}>
+                        <div className='bg-no-repeat w=[200px] h-=[300px]' style={{ backgroundImage: `url(${bgstarimg4})`, backgroundSize: '100%', backgroundPosition: 'center' }}>
                             <p className=' text-white text-3xl font-bold p-13 ps-8 text-center'>+100</p>
                         </div>
                         <p className='text-sm text-center font-bold text-white mt-5 hover:text-yellow-700 duration-300'>
@@ -669,7 +673,7 @@ const Home = () => {
                         </p>
                     </div>
                     <div className='md:w-[15%] m-auto my-10 md:my-0 w-[50%]'>
-                        <div className='bg-no-repeat w=[200px] h-=[300px]' style={{ backgroundImage: `url(${bgstarimg})`, backgroundSize: '100%', backgroundPosition: 'center' }}>
+                        <div className='bg-no-repeat w=[200px] h-=[300px]' style={{ backgroundImage: `url(${bgstarimg5})`, backgroundSize: '100%', backgroundPosition: 'center' }}>
                             <p className=' text-white text-3xl font-bold p-13 ps-8 text-center'>+100</p>
                         </div>
                         <p className='text-sm text-center font-bold text-white mt-5 hover:text-yellow-700 duration-300'>
